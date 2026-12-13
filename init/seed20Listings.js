@@ -386,6 +386,177 @@ const sampleListings = [
         25.2048
       ]
     }
+  },
+  {
+    "title": "Jungle Infinity Pool Villa",
+    "description": "Unwind in a private tropical villa surrounded by lush greenery. Take a refreshing dip in the infinity pool, enjoy open-air dining, and explore the cafés and temples of Ubud.",
+    "price": 8200,
+    "location": "Ubud",
+    "country": "Indonesia",
+    "category": "Amazing Pools",
+    "image": {
+      "filename": "wanderlust-seed-pool-1576013551627-0cc20b96c2a7",
+      "url": "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        115.2625,
+        -8.5069
+      ]
+    }
+  },
+  {
+    "title": "Rooftop Pool Suite",
+    "description": "Enjoy a stylish city stay with access to a rooftop swimming pool and panoramic skyline views. A relaxing base for discovering Dubai's restaurants, beaches, and attractions.",
+    "price": 12500,
+    "location": "Dubai",
+    "country": "United Arab Emirates",
+    "category": "Amazing Pools",
+    "image": {
+      "filename": "wanderlust-seed-pool-1575429198097-ecb0f4d95b55",
+      "url": "https://images.unsplash.com/photo-1575429198097-ecb0f4d95b55?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        55.2708,
+        25.2048
+      ]
+    }
+  },
+  {
+    "title": "Lakeside Resort with Heated Pool",
+    "description": "Relax beside the lake after a day of exploring Queenstown. This resort-style stay offers mountain scenery, comfortable rooms, and a heated pool for every season.",
+    "price": 9100,
+    "location": "Queenstown",
+    "country": "New Zealand",
+    "category": "Amazing Pools",
+    "image": {
+      "filename": "wanderlust-seed-pool-1572331165267-854da2b10ccc",
+      "url": "https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        168.6626,
+        -45.0312
+      ]
+    }
+  },
+  {
+    "title": "Parisian Apartment near the Eiffel Tower",
+    "description": "Stay in a charming Paris apartment close to cafés, bakeries, galleries, and famous landmarks. Explore the city on foot and return to a cosy space after a day out.",
+    "price": 7600,
+    "location": "Paris",
+    "country": "France",
+    "category": "Iconic Cities",
+    "image": {
+      "filename": "wanderlust-seed-paris-1511739001486-6bfe10ce785f",
+      "url": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        2.3522,
+        48.8566
+      ]
+    }
+  },
+  {
+    "title": "Tokyo Skyline Studio",
+    "description": "A compact and thoughtfully designed city studio with quick access to Tokyo's train network, shopping streets, food districts, and cultural attractions.",
+    "price": 6900,
+    "location": "Tokyo",
+    "country": "Japan",
+    "category": "Iconic Cities",
+    "image": {
+      "filename": "wanderlust-seed-tokyo-1540959733332-eab4deabeeaf",
+      "url": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        139.6917,
+        35.6895
+      ]
+    }
+  },
+  {
+    "title": "London Heritage Flat",
+    "description": "Settle into a comfortable flat in a classic London neighbourhood, close to historic streets, museums, parks, and convenient public transport.",
+    "price": 8400,
+    "location": "London",
+    "country": "United Kingdom",
+    "category": "Iconic Cities",
+    "image": {
+      "filename": "wanderlust-seed-london-1513635269975-59663e0ac1ad",
+      "url": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -0.1276,
+        51.5072
+      ]
+    }
+  },
+  {
+    "title": "Modern Glass House in the Woods",
+    "description": "A contemporary hideaway surrounded by trees, designed for slow mornings and quiet evenings. Large windows bring the outdoors in, while nearby trails invite you to explore.",
+    "price": 9700,
+    "location": "Gatlinburg",
+    "country": "United States",
+    "category": "Trending",
+    "image": {
+      "filename": "wanderlust-seed-trending-1600596542815-ffad4c1539a9",
+      "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -83.5102,
+        35.7143
+      ]
+    }
+  },
+  {
+    "title": "Minimalist Desert Retreat",
+    "description": "Recharge in a peaceful desert home with warm natural textures, open views, and quiet outdoor spaces. A great base for stargazing and exploring the surrounding desert landscape.",
+    "price": 8800,
+    "location": "Joshua Tree",
+    "country": "United States",
+    "category": "Trending",
+    "image": {
+      "filename": "wanderlust-seed-trending-1600607687939-ce8a6c25118c",
+      "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -116.3131,
+        34.1347
+      ]
+    }
+  },
+  {
+    "title": "Seaside A-Frame Hideaway",
+    "description": "Escape to a cosy A-frame stay near the coast. Enjoy ocean air, scenic drives, local seafood, and peaceful evenings surrounded by nature.",
+    "price": 7400,
+    "location": "Big Sur",
+    "country": "United States",
+    "category": "Trending",
+    "image": {
+      "filename": "wanderlust-seed-trending-1449158743715-0a90ebb6d2d8",
+      "url": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=80"
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        -121.8081,
+        36.2704
+      ]
+    }
   }
 ];
 
