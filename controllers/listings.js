@@ -40,9 +40,8 @@ module.exports.showListing = async (req, res) => {
     }
     // console.log(listing);
     res.render("listings/show.ejs", { listing });
-  };
+};
 
- 
 module.exports.createListing = async (req, res) => {
   if (!req.file) {
     throw new ExpressError(400, "Please upload a listing image.");
@@ -79,8 +78,7 @@ module.exports.createListing = async (req, res) => {
   res.redirect("/listings");
 };
 
-
-  module.exports.renderEditForm = async (req, res) => {
+module.exports.renderEditForm = async (req, res) => {
     let { id } = req.params;
     const listing = await Listing.findById(id);
     if (!listing) {
@@ -91,9 +89,9 @@ module.exports.createListing = async (req, res) => {
     let originalImageUrl = listing.image.url;
     originalImageUrl = originalImageUrl.replace("/upload", "/upload/h_100");
     res.render("listings/edit.ejs", { listing, originalImageUrl });
-  };
+};
 
-  module.exports.updateListing = async (req, res) => {
+module.exports.updateListing = async (req, res) => {
     let { id } = req.params;
     let listing = await Listing.findByIdAndUpdate(id, { ...req.body.listing });
 
@@ -105,9 +103,9 @@ module.exports.createListing = async (req, res) => {
     }
     req.flash("success", "Listing Updated!");
     res.redirect(`/listings/${id}`);
-  };
+};
 
-  module.exports.destoryListing = async (req, res) => {
+module.exports.destroyListing = async (req, res) => {
       let { id } = req.params;
       let deletedListing = await Listing.findById(id);
 
@@ -120,22 +118,4 @@ module.exports.createListing = async (req, res) => {
 
       req.flash("success", "Listing Deleted!");
       res.redirect("/listings");
-    };
-
-    
-
-
-
-// GET /listings?category=Mountains
-// module.exports.category("/listings", async (req, res) => {
-//   const { category } = req.query;
-//   let allListings;
-
-//   if (category) {
-//     allListings = await Listing.find({ category });
-//   } else {
-//     allListings = await Listing.find({});
-//   }
-
-//   res.render("listings/index", { allListings });
-// });
+};
